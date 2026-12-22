@@ -1,0 +1,10 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/staff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+/staff.html
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
